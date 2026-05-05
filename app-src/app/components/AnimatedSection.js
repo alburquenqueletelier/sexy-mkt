@@ -27,7 +27,7 @@ export default function AnimatedSection({ children, className = "" }) {
     <section
       ref={ref}
       data-visible={visible ? "true" : "false"}
-      className={`futuristic-section ${className}`}
+      className={`futuristic-section perspective-3d ${className}`}
     >
       <div className="futuristic-scan" aria-hidden="true" />
       <div className="futuristic-glow">{children}</div>
